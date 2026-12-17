@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Leon Abiero · Reflection Space y DIME</title>
-<meta name="claude:search" content="Página personal en español de un creador de herramientas de inteligencia artificial en Bilbao. Presenta dos proyectos con vídeo: Reflection Space, para la reflexión profesional en lo social, y DIME, un tutor de matemáticas para niños. Incluye una presentación personal, peticiones concretas con botones para escribir por correo y datos de contacto. Estilo de portfolio o tarjeta de visita digital, con bandas de color azul marino, verde y coral.">
+<title>Leon Abiero · Reflection Space, DIME y Parte IA</title>
+<meta name="claude:search" content="Página personal en español de un creador de herramientas de inteligencia artificial en Bilbao. Presenta tres proyectos: Reflection Space, para la reflexión profesional en lo social, y DIME, un tutor de matemáticas para niños, ambos con vídeo, y Parte IA, un asistente que redacta partes de trabajo para técnicos de campo a partir de fotos y voz, con enlace a la demo. Incluye una presentación personal, peticiones concretas con botones para escribir por correo y datos de contacto. Estilo de portfolio o tarjeta de visita digital, con bandas de color azul marino, verde, azul claro y coral.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,600;0,8..60,700;1,8..60,400&family=Fira+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#FBF8F3,#11151F);--ink:light-dark(#1B2238,#ECEEF3);--soft:light-dark(#5E6A80,#A9B1C2);--card:light-dark(#FFFFFF,#1A2030);--line:light-dark(#E6E1D8,#2A3142);--navy:#1B2238;--coral:#D9694A;--green:#1F6B4F;--greenbg:light-dark(#E3F1EA,#14261F);--coralbg:light-dark(#FBE7E0,#2B1A15)}
+:root{color-scheme:light dark;--bg:light-dark(#FBF8F3,#11151F);--ink:light-dark(#1B2238,#ECEEF3);--soft:light-dark(#5E6A80,#A9B1C2);--card:light-dark(#FFFFFF,#1A2030);--line:light-dark(#E6E1D8,#2A3142);--navy:#1B2238;--coral:#D9694A;--green:#1F6B4F;--greenbg:light-dark(#E3F1EA,#14261F);--coralbg:light-dark(#FBE7E0,#2B1A15);--blue:light-dark(#2D5596,#8EB1EC);--bluebg:light-dark(#E8EDF6,#151C2B)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Fira Sans',system-ui,sans-serif;overflow-x:clip}
@@ -18,6 +18,7 @@ a{color:inherit}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;font-size:16px;cursor:pointer;font-family:inherit}
 .btn:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
 .primary{background:var(--coral);color:#fff}.ghost{border-color:currentColor;background:transparent;color:inherit}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -105,7 +106,7 @@ video{width:100%;border-radius:16px;display:block;background:#000;aspect-ratio:1
 <section class="proj dime" id="dime">
   <div class="wrap pgrid">
     <div>
-      <div class="tag">Mi siguiente proyecto</div>
+      <div class="tag">Otro de mis proyectos</div>
       <h2>DIME</h2>
       <p>Un tutor de matemáticas con IA para niñas y niños de 8 a 10 años (3.º y 4.º de primaria). Cuando un niño se atasca, DIME no le da la respuesta: le ayuda a pensar.</p>
       <ol class="steps">
@@ -118,6 +119,51 @@ video{width:100%;border-radius:16px;display:block;background:#000;aspect-ratio:1
       <div class="facts"><span>Castellano · Euskera · English</span><span>Sin nombres reales</span><span>Buscando colegios para 2027</span></div>
     </div>
     <video controls playsinline preload="metadata" poster="dime-poster.jpg" src="dime.mp4"></video>
+  </div>
+</section>
+
+<style>
+.pia{background:var(--bluebg)}
+.pia .tag,.pia h2{color:var(--blue)}
+.pia .pgrid{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr)}
+.pia .steps b.n{background:#2D5596}
+.pcard{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 10px 30px rgba(27,34,56,.07)}
+.pcard h3{font-size:24px;margin-bottom:14px}
+.fields{list-style:none;padding:0;margin:0 0 16px;display:grid;gap:8px}
+.fields li{display:grid;grid-template-columns:26px 1fr;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.fields li:last-child{border-bottom:0}
+.fields li::before{content:"✓";display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--bluebg);color:var(--blue);font-weight:700;font-size:13px}
+.pnote{display:grid;grid-template-columns:26px 1fr;gap:10px;align-items:start;background:var(--coralbg);border-radius:12px;padding:12px 14px;margin:0;font-size:15px}
+.pnote::before{content:"!";display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--coral);color:#fff;font-weight:700;font-size:14px}
+.pia .btn{margin-top:22px}
+@media(max-width:860px){.pia .pgrid{grid-template-columns:1fr}.pia .pcard{order:2}}
+</style>
+<section class="proj pia" id="parte-ia">
+  <div class="wrap pgrid">
+    <div class="pcard">
+      <h3>Qué incluye el parte</h3>
+      <ul class="fields">
+        <li>Avería</li>
+        <li>Trabajo realizado</li>
+        <li>Materiales</li>
+        <li>Tiempo</li>
+        <li>Comprobaciones de seguridad</li>
+        <li>Trabajo pendiente</li>
+      </ul>
+      <p class="pnote">Si falta algo, la IA lo señala y hace preguntas cortas para completarlo.</p>
+    </div>
+    <div>
+      <div class="tag">Nuevo proyecto</div>
+      <h2>Parte IA</h2>
+      <p>Un asistente de IA para el personal técnico de campo: redes eléctricas, redes de fibra y cargadores de vehículos eléctricos. Con unas fotos y una nota de voz en cualquier idioma, la IA redacta un parte de trabajo completo en castellano.</p>
+      <ol class="steps">
+        <li><b class="n">1</b><span>La persona técnica hace fotos y graba una nota de voz, en cualquier idioma.</span></li>
+        <li><b class="n">2</b><span>La IA redacta el parte y pregunta lo que falta: avisa si falta información o hay un fallo de seguridad.</span></li>
+        <li><b class="n">3</b><span>Parte completo en castellano y un panel de supervisión que destaca el trabajo pendiente y los problemas de seguridad.</span></li>
+      </ol>
+      <div class="facts"><span>Prototipo funcional · Diciembre 2026</span><span>Castellano · Euskera · English</span><span>Fotos + voz</span></div>
+      <a class="btn primary" href="https://leonabiero.github.io/parte-ia/" target="_blank" rel="noopener">Probar la demo&nbsp;<span aria-hidden="true">↗</span><span class="sr">(se abre en una pestaña nueva)</span></a>
+    </div>
   </div>
 </section>
 
@@ -145,7 +191,7 @@ video{width:100%;border-radius:16px;display:block;background:#000;aspect-ratio:1
       <p>No soy programador de formación: diseño el producto, decido cómo debe funcionar y uso la IA para construirlo, siempre escuchando a las personas que lo van a usar.</p>
       <div class="kv">
         <div><b>3+ años</b><span>como consultor de IA</span></div>
-        <div><b>2 productos</b><span>creados con IA: Reflection Space y DIME</span></div>
+        <div><b>3 productos</b><span>creados con IA: Reflection Space, DIME y Parte IA</span></div>
         <div><b>3 idiomas</b><span>en mis herramientas: castellano, euskera e inglés</span></div>
       </div>
     </div>
@@ -168,7 +214,12 @@ video{width:100%;border-radius:16px;display:block;background:#000;aspect-ratio:1
     <div class="tag">Mis peticiones</div>
     <h2>¿Cómo puedes ayudarme?</h2>
     <p class="intro">Cuatro cosas concretas. Si alguna encaja contigo, pulsa el botón: se abrirá un correo para mí con el asunto ya escrito.</p>
-    <div class="agrid2" id="asklist"></div>
+    <div class="agrid2" id="asklist">
+      <div class="ask"><h3>Preséntame a una organización</h3><p>¿Conoces una organización social que podría probar Reflection Space? Una presentación por correo es suficiente.</p><a class="btn primary" href="mailto:leonabiero@gmail.com?subject=Presentaci%C3%B3n%3A%20Reflection%20Space">Quiero presentarte</a></div>
+      <div class="ask"><h3>Prueba DIME en tu colegio</h3><p>Busco 1 o 2 colegios o docentes de 3.º y 4.º de primaria para probar DIME gratis en 2027.</p><a class="btn primary" href="mailto:leonabiero@gmail.com?subject=Piloto%20DIME%202027">Quiero probar DIME</a></div>
+      <div class="ask"><h3>Un café de 20 minutos</h3><p>Cuéntame un reto de tu organización y vemos juntos si la IA puede ayudar.</p><a class="btn primary" href="mailto:leonabiero@gmail.com?subject=Caf%C3%A9%20de%2020%20minutos">Tomemos un café</a></div>
+      <div class="ask"><h3>Trabajo en producto e IA</h3><p>Busco trabajo en Bilbao en producto e inteligencia artificial. Si contratas o conoces una oferta, escríbeme.</p><a class="btn primary" href="mailto:leonabiero@gmail.com?subject=Oportunidad%20de%20trabajo">Tengo una oportunidad</a></div>
+    </div>
   </div>
 </section>
 
@@ -197,14 +248,6 @@ video{width:100%;border-radius:16px;display:block;background:#000;aspect-ratio:1
 <script>
 {
 const mail='leonabiero@gmail.com';
-const asks=[
- ['Preséntame a una organización','¿Conoces una organización social que podría probar Reflection Space? Una presentación por correo es suficiente.','Presentación: Reflection Space','Quiero presentarte'],
- ['Prueba DIME en tu colegio','Busco 1 o 2 colegios o docentes de 3.º y 4.º de primaria para probar DIME gratis en 2027.','Piloto DIME 2027','Quiero probar DIME'],
- ['Un café de 20 minutos','Cuéntame un reto de tu organización y vemos juntos si la IA puede ayudar.','Café de 20 minutos','Tomemos un café'],
- ['Trabajo en producto e IA','Busco trabajo en Bilbao en producto e inteligencia artificial. Si contratas o conoces una oferta, escríbeme.','Oportunidad de trabajo','Tengo una oportunidad']
-];
-const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-document.getElementById('asklist').innerHTML=asks.map(([t,d,s,b])=>`<div class="ask"><h3>${esc(t)}</h3><p>${esc(d)}</p><a class="btn primary" href="mailto:${mail}?subject=${encodeURIComponent(s)}">${esc(b)}</a></div>`).join('');
 const out=document.getElementById('copied');
 document.getElementById('copy').addEventListener('click',async()=>{
  try{await navigator.clipboard.writeText(mail);out.textContent='Correo copiado';}
